@@ -1,0 +1,16 @@
+nr,pytanie,odpowiedz,idx,czas,ma_cytowania,poprawne_numery,bledne,nie_wiem
+101,Co pacjenci piszą o rejestracji i umawianiu wizyt przez telefon?,"[1] Pacjenci krytykują rejestrację telefoniczną, wskazując na brak profesjonalizmu i chaos (np. ""sam umawiał pacjentów"", ""dzwonili śmy co chwilę"").
+
+[3] W opisie jednej z opinii pacjenci skarżą się na głośne radio w poczekalni i brak reakcji personelu na nieodpowiednie zachowanie innych osób (np. ""nikt na to nie reaguje"").
+
+Odpowiedź: Pacjenci często krytykują rejestrację telefoniczną, wskazując na brak profesjonalizmu, chaos i problemy organizacyjne (np. [1], [3]).",3187 2615 2570 1334,8.905281066894531,True,True,[],False
+102,Za co pacjenci chwalą ortopedów?,"Pacjenci chwalą ortopedów przede wszystkim za [1] **profesjonalne podejście** i **dokładne zalecenia** (np. szczegółowe badania, rehabilitację zamiast tylko leków). Doceniają też [2] **szacunkowy stosunek do kolegów po fachu** oraz [3] **dobór odpowiednich zabiegów rehabilitacyjnych**.
+
+W opiniach podkreśla się również [4] **efekty leczenia** i **zadowolenie z rezultatów**, choć zaznacza się, że nie ma lekarzy idealnych (każda pacjentka reaguje inaczej).
+
+Podsumowując: pacjenci chwalą ortopedów za profesjonalizm, podejście do pacjenta oraz skuteczność w leczeniu.",997 1948 3208 1912,10.888367176055908,True,True,[],False
+103,Jakie zarzuty pacjenci mają wobec pielęgniarek i personelu?,"Nie ma bezpośrednich zarzutów pacjentów wobec pielęgniarek i personelu w podanych fragmentach. Jednakże, w kontekście ogólnej krytyki lekarzy (w tym pani doktor Nowak), można wywnioskować, że pacjenci mogą mieć zastrzeżenia do braku empatii czy profesjonalizmu ze strony personelu medycznego, ale konkretne zarzuty wobec pielęgniarek nie są wymienione.
+
+**Odpowiedź:**
+Nie ma bezpośrednich zarzutów pacjentów wobec pielęgniarek i personelu w podanych fragmentach.",3137 3011 2670 2990,7.56206488609314,False,False,[],False
+104,Jakie są godziny otwarcia apteki przy ulicy Marszałkowskiej w Warszawie?,Nie wiem.,231 2568 2207 2546,1.8096020221710205,False,False,[],True

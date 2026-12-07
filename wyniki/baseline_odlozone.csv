@@ -1,0 +1,19 @@
+nr,pytanie,odpowiedz,idx,czas,ma_cytowania,poprawne_numery,bledne,nie_wiem
+101,Co pacjenci piszą o rejestracji i umawianiu wizyt przez telefon?,"Pacjenci w opiniach [1] i [2] wyrażają niezadowolenie z rejestracji i umawiania wizyt przez telefon.
+
+- W [1] pacjent skarży się, że nie został poinformowany o konieczności umówienia dodatkowej wizyty (po wizycie na usg), co spowodowało stratę czasu i kosztów.
+- W [2] pacjent wspomina o ""masakrycznym"" czasie oczekiwania w kolejce (1,5 h) bez wcześniejszego powiadomienia, co sugeruje problemy z komunikacją podczas rejestracji.
+
+Odpowiedź: Pacjenci krytykują rejestrację telefoniczną za brak przejrzystości i informacji (np. konieczność umówienia dodatkowej wizyty lub opóźnienia w wizytach).",1501 2362 469 699,9.606131792068481,True,True,[],False
+102,Za co pacjenci chwalą ortopedów?,"Pacjenci chwalą ortopedów przede wszystkim za [1] **profesjonalizm** i **pomocne podejście**. Lekarze są doceniani za [2] **indywidualne podejście do pacjenta**, **empatię** oraz **dokładną analizę przypadków**. Pacjenci podkreślają również [3] **życzliwość, cierpliwość i chęć pomocy**, a także **efektywność leczenia** (np. zmniejszenie bólu kręgosłupa).
+
+W przypadku ortodontów chwalone są [4] **komfort leczenia**, **indywidualne traktowanie pacjentów** oraz **wysoka kultura osobista** lekarzy. Pacjenci doceniają również **profesjonalne podejście do pracy** i **pełne zaangażowanie** w leczenie.
+
+Podsumowując, pacjenci chwalą ortopedów za [1] **profesjonalizm i pomocne podejście**, a ortodontów za [4] **komfort leczenia i wysoką kulturę osobistą**.",997 1904 987 801,13.736173152923584,True,True,[],False
+103,Jakie zarzuty pacjenci mają wobec pielęgniarek i personelu?,"Nie ma w podanych fragmentach informacji bezpośrednio dotyczących zarzutów pacjentów wobec **pielęgniarek** lub **personelu**.
+
+Jednakże, w kontekście ogólnym, można zauważyć krytykę dotyczącą **komunikacji** i **obsługi pacjenta** (np. w [1]), ale nie ma szczegółowych zarzutów skierowanych wyłącznie do personelu medycznego poza lekarzem.
+
+W związku z tym:
+**Nie wiem**.",514 1881 2823 3179,7.074629783630371,True,True,[],True
+104,Jakie są godziny otwarcia apteki przy ulicy Marszałkowskiej w Warszawie?,Nie wiem.,2275 2568 2838 2546,1.9766230583190918,False,False,[],True

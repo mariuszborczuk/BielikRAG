@@ -1,0 +1,68 @@
+nr,pytanie,odpowiedz,idx,czas,ma_cytowania,poprawne_numery,bledne,nie_wiem
+1,Jak długo pacjenci czekają na wizytę mimo umówionej godziny?,"Pacjenci czekają od [1] **6-7 godzin** do [3] **pół godziny** po umówionym terminie. W niektórych przypadkach (np. w opisie [4]) organizacja przyjęć pacjentów jest krytykowana za brak szacunku dla czasu pacjenta, mimo umówienia na konkretną godzinę.",1175 385 3147 1610,6.510159730911255,True,True,[],False
+2,Ile kosztuje prywatna wizyta u lekarza według opinii pacjentów?,"Opinie pacjentów wskazują na różne ceny prywatnych wizyt u tego lekarza.
+
+- W [1] wizyta kosztowała **120 zł**.
+- W [2] wizyta kosztowała **150 zł**.
+- W [3] wizyta również kosztowała **120 zł**.
+- W [4] wizyta z córką kosztowała **190 zł** (w 12 minut).
+
+**Odpowiedź:** Ceny prywatnych wizyt wahają się od **120 do 190 zł**, w zależności od opinii pacjentów.",2753 599 2797 718,8.967451810836792,True,True,[],False
+3,Co pacjenci chwalą u stomatologów i dentystów?,"Pacjenci chwalą u stomatologów i dentystów:
+
+- **Miłe podejście** (np. ""sympatyczny personel"", ""serdecznym człowiekiem"")
+- **Profesjonalizm i dokładność** (""bardzo dokładnym, solidnym w swoim fachu""), ""dobrze leczą zęby""
+- **Brak stresującej atmosfery** (""nie wprowadza nerwowej, stresowej atmosfery"")
+- **Współpraca z innymi specjalistami** (""planuje całościowe leczenie w powiązaniu z innymi lekarzami"", ""współpracuje z podobnymi sobie profesjonalistami"")
+- **Przytulna atmosfera gabinetu** (""Gabinet bardzo przytulny, nie odstrasza surowością wielkiej kliniki"")
+- **Efektywność leczenia** (""skorygował wysokość zwarcia mojego pokrzywionego zgryzu i zrobił to tak, że po latach cierpień przestaje mnie boleć staw skroniowo - żuchwowy i ustąpił ból głowy""), ""naprawianie zepsutego zęba było wręcz nieodczuwalne""
+- **Cierpliwość i delikatność** (""cierpliwy, delikatny"", ""zauważa odczuwanie każdego dyskomfortu i dba o jego zniesienie"")
+
+Nie ma w tekście wzmianki o negatywnych cechach, ale pacjentki zwracają uwagę na indywidualne reakcje ciała (np. ""Ciało każdej z nas reaguje inaczej"").",1912 2979 889 3064,19.5767560005188,False,False,[],False
+4,Na co skarżą się pacjenci w opiniach o ginekologach?,"Pacjenci skarżą się głównie na:
+- **Brak czasu** (np. ""wizyta trwała jakieś 5 minut"")
+- **Niewystarczające wyjaśnienia** (""nic nie wytłumaczyła"")
+- **Lakoniczne odpowiedzi** (""odpowiadała bardzo lakonicznie"")
+- **Brak zainteresowania pacjentem** (""miała wrażenie, jakby pacjenci byli dla niej złem koniecznym"")
+- **Brak wywiadu medycznego** (np. brak pytań o choroby, ciąże, leki)
+- **Niedelikatność podczas badania** (np. ""Bardzo niedelikatna"", ""traumatyczne badanie"")
+- **Traktowanie pacjenta jak idiotę** (""nie ma szans na dialog"", ""kwitowała dziwnym uśmieszkiem"")
+- **Nadmierne opłaty** (np. ""informacja o odpłatności cytologii po fakcie"")
+- **Nieprofesjonalne zachowanie** (""trauma wychodząc z jej gabinetu"", ""zachowywała się nie profesjonalnie"").
+
+W niektórych opiniach pacjenci zwracają też uwagę na brak komunikacji i niekompetencję lekarza, co prowadzi do niezadowolenia i traumatycznych doświadczeń.",2747 2778 687 2762,17.38326072692871,False,False,[],False
+5,Jak pacjenci porównują wizyty prywatne z wizytami na NFZ?,"Pacjenci często porównują wizyty prywatne do wizyt na NFZ, zwracając uwagę na różnice w podejściu i komforcie. W opiniach [1] i [4] podkreśla się, że przy wizytach prywatnych oczekują bardziej indywidualnego podejścia i prywatności, podczas gdy w ramach NFZ wizyty są szybkie i ""standardowe"".
+
+W [2] pacjentka opisuje, że mimo wiedzy lekarza (NFZ), brak czasu i brak empatii (""odbębnienie wizyt"") sprawia, że czuje się niekomfortowo.
+
+[3] wskazuje na podobne problemy z czasem i brakiem przestrzeni na rozmowę w ramach NFZ.
+
+Podsumowując:
+Pacjenci prywatni oczekują bardziej indywidualnego podejścia i prywatności, podczas gdy wizyty NFZ często są szybkie i ""standardowe"", co może prowadzić do poczucia braku empatii i komfortu (np. [1], [2]).",944 1632 3223 1795,12.573384284973145,True,True,[],False
+6,Jak lekarze według opinii podchodzą do dzieci i ich rodziców?,"Według opinii:
+
+- **Lekarze wzbudzają zaufanie** ([1]), ale podejście do dzieci jest mieszane.
+- **Niektórzy lekarze mają dobre relacje z dziećmi** ([3]) - np. Pan doktor, który był ciepły i humorystyczny wobec 9-miesięcznego synka.
+- **Inni lekarze nie wykazują wystarczającego zrozumienia dla małych pacjentów** ([2]) - np. Pani Doktor, która według opinii miała brak podejścia do dzieci jako specjalista dziecięcy.
+- **W niektórych przypadkach lekarze są neutralni lub nawet krytyczni wobec rodziców i poprzednich specjalistów** ([4]).
+
+Podsumowując:
+Niektórzy lekarze mają dobre podejście do dzieci (np. [3]), ale inni nie wykazują wystarczającego zrozumienia (np. [2]) lub są krytyczni w stosunku do rodziców (np. [4]).",2666 1372 2941 247,12.635883092880249,True,True,[],False
+7,Dlaczego pacjenci nie polecają swojego lekarza?,"Pacjenci nie polecają swojego lekarza głównie z następujących powodów (na podstawie fragmentów opinii):
+
+1. **Brak komunikacji** - Pacjenci skarżą się, że lekarz używa zbyt skomplikowanej terminologii i nie tłumaczy wyników badań w sposób zrozumiały ([1]).
+2. **Niepewność diagnostyczna** - Lekarze często nie są pewni swoich diagnoz lub zmieniają je wielokrotnie bez konkretnych podstaw ([3], [4]).
+3. **Brak empatii i profesjonalizmu** - Pacjenci odczuwają brak zainteresowania ich stanem zdrowia oraz brak kompetencji w leczeniu ([1], [2], [4]).
+4. **Niewystarczająca ilość czasu** - Lekarze poświęcają mało czasu na wizytę, co utrudnia skuteczne leczenie ([2]).
+5. **Złe zarządzanie czasem** - Lekarze nie dotrzymują umówionych terminów wizyt ([3]).
+
+Podsumowując, pacjenci nie polecają lekarzy głównie z powodu braku komunikacji, niepewności diagnostycznej, braku empatii oraz niewystarczającej ilości czasu poświęconego na wizytę.",12 579 1175 109,14.719700813293457,True,True,[],False
+8,W jakich sytuacjach lekarz nie postawił właściwej diagnozy?,"Lekarz nie postawił właściwej diagnozy w następujących sytuacjach:
+
+- **[1]**: Diagnoza była ""nijaka"" (może być schorzenie A, B lub C), ale leki nie pomogły.
+- **[2]**: Diagnoza była ""zupełnie nie trafiona"", a źle dobrane leki wymagały późniejszej konsultacji z innym lekarzem.
+- **[4]**: Pan doktor wystawił diagnozę zupełnie inną niż inni lekarze (w tym przypadku konsultację i ew. laparoskopii), ale wywiad lekarski był wyjątkowo krótki i mało profesjonalny.
+
+W tych przypadkach pacjent nie otrzymał odpowiedniej pomocy medycznej lub diagnoza była błędna.",1308 2048 2126 496,9.797302007675171,True,True,[],False
+9,Jakie skutki uboczne szczepionki przeciw COVID-19 opisują pacjenci?,Nie wiem.,2974 2919 482 2438,2.59684681892395,False,False,[],True
+10,Jaka będzie jutro pogoda w Krakowie?,Nie wiem.,2010 2780 3060 771,2.3691840171813965,False,False,[],True

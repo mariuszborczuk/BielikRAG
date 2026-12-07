@@ -1,0 +1,63 @@
+nr,pytanie,odpowiedz,idx,czas,ma_cytowania,poprawne_numery,bledne,nie_wiem
+1,Jak długo pacjenci czekają na wizytę mimo umówionej godziny?,"Pacjenci czekają od **20 do 60 minut** (w zależności od relacji).
+
+W opiniach [1] i [3] wspomina się o czekaniu **20-25 minut**, natomiast w [2] pacjent czekał **pół godziny**. W [4] nie ma dokładnego czasu oczekiwania, ale sugeruje się, że wizyty mogą trwać dłużej (minimum 20 minut), co może oznaczać opóźnienia.
+
+Odpowiedź: **Pacjenci czekają od 20 do 60 minut** mimo umówionej godziny.",1523 3147 2362 699,8.361739873886108,True,True,[],False
+2,Ile kosztuje prywatna wizyta u lekarza według opinii pacjentów?,"Na podstawie fragmentów opinii można stwierdzić, że:
+
+- **Cena wizyty** w gabinecie prywatnym wynosi od około **80 zł** (w przypadku pediatry) do nawet **250 zł** (za badanie laryngologiczne).
+- W niektórych przypadkach (np. u ginekologa) cena jest ""przystępna"" i obejmuje dodatkowe badania (USG, cytologia), ale w innych (np. laryngolog) pacjenci uważają ją za zbyt wysoką w stosunku do oferowanej pomocy.
+
+**Odpowiedź:**
+Ile kosztuje prywatna wizyta u lekarza według opinii pacjentów? – Ceny wahają się od **80 zł** do nawet **250 zł**, ale pacjenci często krytykują wysokie ceny w porównaniu do jakości usług.",1840 1135 2404 77,10.50614309310913,False,False,[],False
+3,Co pacjenci chwalą u stomatologów i dentystów?,"Pacjenci chwalą u stomatologów i dentystów:
+
+- **Profesjonalizm** (np. ""najlepszy wybór"", ""pro podejście"")
+- **Doświadczenie i umiejętności** (""dużo pracy""), ""absolutną pewność""
+- **Miłe i rzeczowe podejście** (""miłe, rzeczowe""), ""na wizyty przychodzi się z radością""
+- **Sprzęt i wyposażenie gabinetu** (np. ""super design"", ""super sprzęt"")
+- **Ceny** (""bardzo dobre ceny"", ""super jak na standard obsługi i gabinetu"")
+- **Zadowolenie z leczenia** (""piękne uczucie, jak zresztą odzwierciedla to mój uśmiech""), ""zapomną o negatywnych wspomnieniach""
+
+Nie ma jednoznacznego wskazania konkretnych cech (np. brak informacji o cierpliwości czy empatii w każdym przypadku), ale ogólnie pacjenci chwalą lekarzy za ich kompetencje, podejście i jakość usług.",2658 753 1297 1986,11.53045916557312,False,False,[],False
+4,Na co skarżą się pacjenci w opiniach o ginekologach?,"Pacjenci skarżą się głównie na:
+- **Brak delikatności podczas badania** (np. [1])
+- **Niechęć do dialogu i wyjaśniania** (np. [2], [3])
+- **Wysokie koszty usług** (np. [1])
+- **Częste ignorowanie wątpliwości pacjentów** (np. [3])
+- **Brak kompetencji w diagnostyce (np. [4])**
+- **Nieprzyjemny, chłodny stosunek do pacjentek** (np. [2], [3])
+- **Wywieranie presji finansowej** (np. [1])
+
+Odpowiedzi pochodzą z fragmentów: [1], [2], [3], [4].",2778 664 2646 404,11.791439771652222,True,True,[],False
+5,Jak pacjenci porównują wizyty prywatne z wizytami na NFZ?,"Pacjenci porównują wizyty prywatne z wizytami na NFZ, wskazując na kilka kluczowych różnic:
+
+- **Cena**: W prywatnych gabinetach ceny mogą być wyższe (np. w opisie [3] wizyta kosztowała 200 zł), ale pacjenci często uważają, że warto zapłacić za indywidualne podejście i brak kolejek ([1], [3]).
+- **Czas wizyty**: Wizyty prywatne zazwyczaj trwają dłużej (np. w opisie [1] doktor ma czas na wysłuchanie pytań) niż te na NFZ, gdzie pacjenci mogą czekać długo (opis [4] o przyjmowaniu prywatnych między publicznymi).
+- **Dostępność badań i konsultacji**: W prywatnych gabinetach często dostępne są dodatkowe badania (np. USG w cenie wizyty [1]), których może brakować na NFZ ([4] o ilości zaleconych leków).
+- **Komfort pacjenta**: Niektórzy pacjenci wolą prywatne wizyty, bo czują się bardziej komfortowo ([1] o miłym podejściu i rozluźnieniu) niż w publicznych placówkach (opis [4] o niekomfortowym przyjmowaniu prywatnych między publicznymi).
+
+Podsumowując, pacjenci często chwalą wizyty prywatne za indywidualne podejście i dostępność badań, ale krytykują je za wyższe koszty. Wizyty na NFZ są tańsze, ale mogą być mniej komfortowe i krótsze ([4]).",1840 2315 1135 1621,17.940863847732544,True,True,[],False
+6,Jak lekarze według opinii podchodzą do dzieci i ich rodziców?,"Według opinii:
+
+- **Lekarze starają się dużo tłumaczyć rodzicom** ([1]).
+- **Niektórzy mają trudności z podejściem do dzieci**, zwłaszcza w czasie badań ([1], [3]).
+- **Istnieją opinie krytyczne wobec braku delikatności i zrozumienia dla małych pacjentów** ([1]).
+- **Lekarze wzbudzają zaufanie** ([2]), ale mogą też sprawiać wrażenie ignorujących rodziców ([2]).
+- **Niektórzy lekarze mają specyficzne podejście do dzieci – tylko gdy są grzeczne**, a w przypadku nieposłuszeństwa wizyta może być ""na marne"" ([3]).
+- **Istnieją zarzuty o straszenie i niespójność diagnoz** ([4]), co podważa ich wiarygodność.
+- **Niektórzy lekarze nie wierzą innym specjalistom lub lekceważą ich opinie** ([4]).
+
+Podsumowując, podejście lekarzy do dzieci i rodziców jest mieszane – od pozytywnego zaangażowania po krytyczne uwagi o braku empatii czy spójności w diagnozach.",1372 2666 1766 274,13.73046875,True,True,[],False
+7,Dlaczego pacjenci nie polecają swojego lekarza?,"Pacjenci nie polecają swojego lekarza głównie z powodu [1] braku empatii i nieprzyjemnego podejścia do pacjentów, a także [2], [3] i [4] opóźnień w wizytach oraz pośpiechu podczas konsultacji. Lekarze są krytykowani za brak czasu na rozmowę, utarte schematy leczenia i brak informowania o skutkach ubocznych leków ([3]). Pacjenci czują się niedosłuchani lub ignorowani ([2]), a także rozczarowani brakiem diagnozy i planu leczenia ([4]).",2221 158 697 49,7.873813152313232,True,True,[],False
+8,W jakich sytuacjach lekarz nie postawił właściwej diagnozy?,"Lekarz nie postawił właściwej diagnozy w następujących sytuacjach:
+
+- [1] **Brak wywiadu i zignorowanie niepokojących objawów** (nie przeprowadził wywiadu, mimo że pacjent miał kilka niepokojących symptomów).
+- [2] **Niewłaściwa diagnoza niedoczynności tarczycy** (pomimo nieprawidłowości w badaniach, lekarz błędnie zdiagnozował niedoczynność, co potwierdzili inni lekarze).
+- [3] **Zbagatelizowanie wyników badań i brak właściwej diagnozy celiakii** (pani doktor nie wzięła pod uwagę wyników gastroskopii wskazujących na zakażenie bakteryjne i grzybicę).
+- [4] **Niewłaściwe podejście do pacjenta podczas badania proktologicznego** (lekarz krzyczał na pacjenta, zamiast mu pomóc, co było oburzające dla innych pacjentów w poczekalni).
+
+W tych przypadkach lekarz nie postawił właściwej diagnozy lub zignorował istotne wyniki badań.",2632 459 1165 2346,13.043238162994385,True,True,[],False
+9,Jakie skutki uboczne szczepionki przeciw COVID-19 opisują pacjenci?,Nie wiem.,2035 2794 2541 750,0.5769639015197754,False,False,[],True
+10,Jaka będzie jutro pogoda w Krakowie?,Nie wiem.,2724 2010 2008 2636,0.3801558017730713,False,False,[],True
