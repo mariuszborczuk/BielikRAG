@@ -1,16 +1,27 @@
 nr,pytanie,odpowiedz,idx,czas,ma_cytowania,poprawne_numery,bledne,nie_wiem
-101,Co pacjenci piszą o rejestracji i umawianiu wizyt przez telefon?,"[1] Pacjenci krytykują rejestrację telefoniczną, wskazując na brak profesjonalizmu i chaos (np. ""sam umawiał pacjentów"", ""dzwonili śmy co chwilę"").
+101,Co pacjenci piszą o rejestracji i umawianiu wizyt przez telefon?,"[1] **Rejestracja i umawianie wizyt przez telefon**: Pacjenci nie polecają tego sposobu, ponieważ często muszą czekać na połączenie lub są ignorowani. W jednym przypadku pacjent musiał dzwonić trzy razy, zanim udało mu się umówić wizytę.
 
-[3] W opisie jednej z opinii pacjenci skarżą się na głośne radio w poczekalni i brak reakcji personelu na nieodpowiednie zachowanie innych osób (np. ""nikt na to nie reaguje"").
+[2] **Umowa z pacjentem**: Pacjenci skarżą się na brak profesjonalizmu i zaangażowania ze strony lekarza. Mimo że lekarz wydaje się być miła, nie pomaga w rozwiązywaniu problemów pacjentów.
 
-Odpowiedź: Pacjenci często krytykują rejestrację telefoniczną, wskazując na brak profesjonalizmu, chaos i problemy organizacyjne (np. [1], [3]).",3187 2615 2570 1334,8.905281066894531,True,True,[],False
-102,Za co pacjenci chwalą ortopedów?,"Pacjenci chwalą ortopedów przede wszystkim za [1] **profesjonalne podejście** i **dokładne zalecenia** (np. szczegółowe badania, rehabilitację zamiast tylko leków). Doceniają też [2] **szacunkowy stosunek do kolegów po fachu** oraz [3] **dobór odpowiednich zabiegów rehabilitacyjnych**.
+[3] **Organizacja wizyty**: Rejestracja jest dobrze zorganizowana, ale personel pomocniczy pozostawia wiele do życzenia. Recepcja jest głośna, a pacjenci muszą czekać długo przed gabinetem.
 
-W opiniach podkreśla się również [4] **efekty leczenia** i **zadowolenie z rezultatów**, choć zaznacza się, że nie ma lekarzy idealnych (każda pacjentka reaguje inaczej).
+[4] **Umowa z pacjentem**: Pacjenci uważają, że lekarz jest życzliwie nastawiona, ale nie widzi poprawy w leczeniu po kilku miesiącach terapii.",3187 2615 2570 1334,4.360818862915039,True,True,[],False
+102,Za co pacjenci chwalą ortopedów?,"[1] Pacjenci chwalą ortopedów za profesjonalizm i indywidualne podejście do pacjenta. W przypadku Pana Pawła Ambroziaka, pacjentka podkreśla przyjemną atmosferę podczas konsultacji oraz zalecenie szczegółowego badania i profesjonalnej rehabilitacji, zamiast stosowania znieczulających leków i zabiegów bez zmian w samopoczuciu.
 
-Podsumowując: pacjenci chwalą ortopedów za profesjonalizm, podejście do pacjenta oraz skuteczność w leczeniu.",997 1948 3208 1912,10.888367176055908,True,True,[],False
-103,Jakie zarzuty pacjenci mają wobec pielęgniarek i personelu?,"Nie ma bezpośrednich zarzutów pacjentów wobec pielęgniarek i personelu w podanych fragmentach. Jednakże, w kontekście ogólnej krytyki lekarzy (w tym pani doktor Nowak), można wywnioskować, że pacjenci mogą mieć zastrzeżenia do braku empatii czy profesjonalizmu ze strony personelu medycznego, ale konkretne zarzuty wobec pielęgniarek nie są wymienione.
+[2] Pacjenci doceniają szacunek ortopedów dla innych specjalistów oraz brak krytyki kolegów po fachu. W przypadku dr Olkowskiego, pacjentka zauważa jego duży szacunek i niekrytykowanie innych lekarzy, co jest nietypowe w środowisku medycznym.
 
-**Odpowiedź:**
-Nie ma bezpośrednich zarzutów pacjentów wobec pielęgniarek i personelu w podanych fragmentach.",3137 3011 2670 2990,7.56206488609314,False,False,[],False
-104,Jakie są godziny otwarcia apteki przy ulicy Marszałkowskiej w Warszawie?,Nie wiem.,231 2568 2207 2546,1.8096020221710205,False,False,[],True
+[3] Pacjenci mają zarówno pozytywne, jak i negatywne opinie o ortopedach. Dr Łukaniec został skrytykowany za brak podejścia do pacjenta oraz przytyki wobec obcych osób na oddziale rehabilitacyjnym. Z drugiej strony, pacjenci chwalą jego wiedzę medyczną i umiejętność doboru odpowiednich zabiegów rehabilitacyjnych.
+
+[4] Pacjenci mogą wyrażać różne opinie na temat lekarzy, w tym pozytywne (polecanie) lub negatywne (odradzanie). Ważne jest, aby nie generalizować opinii tylko na podstawie doświadczeń jednej osoby.",997 1948 3208 1912,5.014112949371338,True,True,[],False
+103,Jakie zarzuty pacjenci mają wobec pielęgniarek i personelu?,"[1] Pacjenci skarżą się na brak obsługi komputerowej oraz ogólne pretensje do pani doktor Nowak, która zajmuje się starszymi pacjentami. Nie podają konkretnych przykładów, ale wyrażają niezadowolenie z jej zachowania.
+
+[2] Pacjentka uważa, że lekarz rzeczowo odniósł się do postawionego zarzutu i przeprowadził rozmowę w sposób konkretny i fachowy. Poleca go jako lekarza.
+
+[3] Pielęgniarka wezwała pacjenta na izbę przyjęć, a następnie nie udzieliła mu pierwszej pomocy ani nie poinformowała o możliwości wezwania karetki. Pacjentka czuje się zawiedziona brakiem profesjonalizmu ze strony personelu medycznego.
+
+[4] Pacjenci krytykują brak zainteresowania ich problemami przez lekarza Michałaowskiego oraz niewłaściwe informowanie o skutkach ubocznych leków. Nie są zadowoleni z krótkiego czasu wizyty i nastawienia na większą liczbę pacjentów.",3137 3011 2670 2990,4.17851996421814,True,True,[],False
+104,Jakie są godziny otwarcia apteki przy ulicy Marszałkowskiej w Warszawie?,"[1] W Chorzowie Pani Doktór przyjmuje w piątki od 17, ale najlepiej zadzwonić tam i się umówić na kontretną godzinę (czasem trzeba dzwonić kilka razy jak nikt nie odbiera telefonu, bo ta mała poradania czynna jest tylko jak jakiś lekarz akurat przyjmuje). Wizyta w Chorzowie kosztuje 40 albo 50 zł (nie pamiętam dokładnie, ale wydaje mi się, że w tym roku podrożała z 40 na 50 zł). Pani Doktór przyjmuje też prawatnie gdziś w Katowicach (w okolicach Słonecznej Pętli) w czwartki popołudniu, ale tam wizyta jak się kiedyś dowadywałam kosztowała 80 zł.
+
+[2] Była m tylko na jeden wizycie w związku z niepokojącymi mnie objawami. Lekarz delikatnie bada, odpowiada na pytania i tłumaczy wszystko. Nie było specjalnego opóźnienia w przyjęciu, i można było wybrać w miarę szybko termin wizyty. Lokalizacja gabinetu Gdańsk Morena, blisko głównej ulicy i komunikacji czyli dojazd łatwy też na plus.
+
+[3] Wizyta kosztowała 150 zł. Lekarz kazał wypełnić ankietę, na której należało wpisać swoje objawy. Wypełniał em ją 20 minut, podczas gdy doktor opowiadał jakie znane osoby odwiedzają jego gabinet. Lekarz, kiedy dowiedział się, że mieszkam w Warszawie od niedawna, rozpoczął rozważania o tym, kto jest prawdziwym warszawiakiem, a kto nie. Po wypełnieniu an",231 2568 2207 2546,6.124753952026367,True,True,[],False

@@ -1,5 +1,4 @@
-# Projekt RAG z Bielikiem (LM Studio) - Mac z Apple Silicon (M1-M4), Python 3.11-3.12
-torch>=2.3              # zawiera obsługę GPU Apple (MPS)
+torch>=2.3
 sentence-transformers>=3.0
 pandas>=2.0
 numpy>=1.26
@@ -7,5 +6,3 @@ scikit-learn>=1.3
 requests>=2.31
 jupyterlab>=4.0
 ipykernel>=6.0
-# opcjonalnie (rozszerzenie B - wątki LDA z treści projektu):
-# gensim>=4.3

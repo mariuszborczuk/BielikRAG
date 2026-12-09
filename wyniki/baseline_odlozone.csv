@@ -1,19 +1,25 @@
 nr,pytanie,odpowiedz,idx,czas,ma_cytowania,poprawne_numery,bledne,nie_wiem
-101,Co pacjenci piszą o rejestracji i umawianiu wizyt przez telefon?,"Pacjenci w opiniach [1] i [2] wyrażają niezadowolenie z rejestracji i umawiania wizyt przez telefon.
+101,Co pacjenci piszą o rejestracji i umawianiu wizyt przez telefon?,"[1] ""Nie jestem w stanie się wypowiedzieć"" (nie dotyczy)
 
-- W [1] pacjent skarży się, że nie został poinformowany o konieczności umówienia dodatkowej wizyty (po wizycie na usg), co spowodowało stratę czasu i kosztów.
-- W [2] pacjent wspomina o ""masakrycznym"" czasie oczekiwania w kolejce (1,5 h) bez wcześniejszego powiadomienia, co sugeruje problemy z komunikacją podczas rejestracji.
+[2] ""Pani doktor dobra, postawiła wstępną diagnozę, zaleciła badania aczkolwiek czas spędzony w kolejce to masakra"" (czas oczekiwania)
 
-Odpowiedź: Pacjenci krytykują rejestrację telefoniczną za brak przejrzystości i informacji (np. konieczność umówienia dodatkowej wizyty lub opóźnienia w wizytach).",1501 2362 469 699,9.606131792068481,True,True,[],False
-102,Za co pacjenci chwalą ortopedów?,"Pacjenci chwalą ortopedów przede wszystkim za [1] **profesjonalizm** i **pomocne podejście**. Lekarze są doceniani za [2] **indywidualne podejście do pacjenta**, **empatię** oraz **dokładną analizę przypadków**. Pacjenci podkreślają również [3] **życzliwość, cierpliwość i chęć pomocy**, a także **efektywność leczenia** (np. zmniejszenie bólu kręgosłupa).
+[3] ""Jestem zadowolony z wizyty, która była szybka, konkretna a diagnoza trafiona"" (szybkość i jakość wizyty)
 
-W przypadku ortodontów chwalone są [4] **komfort leczenia**, **indywidualne traktowanie pacjentów** oraz **wysoka kultura osobista** lekarzy. Pacjenci doceniają również **profesjonalne podejście do pracy** i **pełne zaangażowanie** w leczenie.
+[4] ""Miły, kontaktowy. Wysłuchuje pacjentów. Wszystko tłumaczy. Jeżeli potrzebne jest badanie czy konsultacja - kieruje. Są do niego kolejki, bo nie wyrzuca pacjenta po 3 minutach"" (kontaktowość i profesjonalizm)",1501 2362 469 699,3.0677878856658936,True,True,[],False
+102,Za co pacjenci chwalą ortopedów?,"[1] **Za profesjonalizm i indywidualne podejście** (fragment [1])
 
-Podsumowując, pacjenci chwalą ortopedów za [1] **profesjonalizm i pomocne podejście**, a ortodontów za [4] **komfort leczenia i wysoką kulturę osobistą**.",997 1904 987 801,13.736173152923584,True,True,[],False
-103,Jakie zarzuty pacjenci mają wobec pielęgniarek i personelu?,"Nie ma w podanych fragmentach informacji bezpośrednio dotyczących zarzutów pacjentów wobec **pielęgniarek** lub **personelu**.
+[2] **Za miłą atmosferę, empatię i indywidualne podejście do pacjenta** (fragmenty [2], [3])
 
-Jednakże, w kontekście ogólnym, można zauważyć krytykę dotyczącą **komunikacji** i **obsługi pacjenta** (np. w [1]), ale nie ma szczegółowych zarzutów skierowanych wyłącznie do personelu medycznego poza lekarzem.
+[4] **Za komfort leczenia, zaangażowanie i przyjazne relacje z pacjentem** (fragment [4])",997 1904 987 801,2.024165153503418,True,True,[],False
+103,Jakie zarzuty pacjenci mają wobec pielęgniarek i personelu?,"[1] **Komentarz**: Trudna, a czasami niemożliwa komunikacja, przedmiotowe traktowanie pacjenta, brak empatii, autorytarne podejście, uciszanie pacjenta.
 
-W związku z tym:
-**Nie wiem**.",514 1881 2823 3179,7.074629783630371,True,True,[],True
-104,Jakie są godziny otwarcia apteki przy ulicy Marszałkowskiej w Warszawie?,Nie wiem.,2275 2568 2838 2546,1.9766230583190918,False,False,[],True
+[2] **Ocena wizyty u ginekologa**: Profesjonalna obsługa, poświęcenie czasu, przedyskutowanie leczenia, ale brak możliwości umówienia kolejnej wizyty i wsparcia w przypadku skutków ubocznych.
+
+[3] **Relacja z lekarzem**: Arogancka postawa od początku wizyty, traktowanie jak intruza, brak badań mimo dolegliwości, sugestia wezwania pogotowia zamiast pomocy medycznej.
+
+[4] **Opinia o placówce Medicover**: Oczekiwanie pół godziny na wizytę, aroganckie zachowanie lekarza, brak empatii i wsparcia dla pacjenta.",514 1881 2823 3179,3.743760824203491,True,True,[],False
+104,Jakie są godziny otwarcia apteki przy ulicy Marszałkowskiej w Warszawie?,"[1] [1] W pomysł stworzenia placówki zaangażowane jest - wspólnie z Wojskowym Instytutem Medycznym - Stowarzyszenie Szpitala Ujazdowskiego, które było inicjatorem powołania muzeum Szpitala Wojskowego na Ujazdowie - największego i najstarszego polskiego szpitala wojskowego. O tym, czy i kiedy, a także w jakiej skali uda się zrealizować przedsięwzięcie, przesądzi - jak podkreślają pomysłodawcy - ilość funduszy, które uda się pozyskać. "" Wiele lat temu, kiedy powstawał Wojskowy Instytut Medyczny, mówiono, że dziedziczy on tradycje Centrum Wyszkolenia Sanitarnego (CWS) funkcjonującego w Warszawie w Szpitalu Ujazdowskim; była to szkoła podchorążych, w której kształcono przyszłych lekarzy wojskowych "" – wskazał w rozmowie z PAP dyrektor WIM gen. Grzegorz Gielerak.
+
+[2] [1] Była m tylko na jeden wizycie w związku z niepokojącymi mnie objawami. Lekarz delikatnie bada, odpowiada na pytania i tłumaczy wszystko. Nie było specjalnego opóźnienia w przyjęciu, i można było wybrać w miarę szybko termin wizyty. Lokalizacja gabinetu Gdańsk Morena, blisko głównej ulicy i komunikacji czyli dojazd łatwy też na plus.
+
+[3] [2] Jestem zaskoczona zachowaniem Pana doktora - oczywiscie pozytywnie. Na chwile obecna nie mieszkam w Polsce, wiec trudno jest umowic wizyte kiedy jest sie w kraju tylko na kilka dni co pare miesiecy (dodatkowo nie jestem z Warszawy). Pan",2275 2568 2838 2546,6.253032922744751,True,True,[],False

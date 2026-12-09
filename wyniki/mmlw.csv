@@ -1,68 +1,44 @@
 nr,pytanie,odpowiedz,idx,czas,ma_cytowania,poprawne_numery,bledne,nie_wiem
-1,Jak długo pacjenci czekają na wizytę mimo umówionej godziny?,"Pacjenci czekają od [1] **6-7 godzin** do [3] **pół godziny** po umówionym terminie. W niektórych przypadkach (np. w opisie [4]) organizacja przyjęć pacjentów jest krytykowana za brak szacunku dla czasu pacjenta, mimo umówienia na konkretną godzinę.",1175 385 3147 1610,6.510159730911255,True,True,[],False
-2,Ile kosztuje prywatna wizyta u lekarza według opinii pacjentów?,"Opinie pacjentów wskazują na różne ceny prywatnych wizyt u tego lekarza.
+1,Jak długo pacjenci czekają na wizytę mimo umówionej godziny?,"[1] Pani doktor jest miła i uprzejma na wizycie prywatnej tylko i wyłącznie. W szpitalu gdy się umawia na konkretną godzinę nigdy nie dotrzymuje słowa, trzeba czekać ok. 6 - 7 godzin aż sobie przypomni o umówionym badaniu. Diagnozę stawiała 3 razy, za każdym razem inną, w każdej diagnozie była pewna na 100 %, że to ta choroba, a żadna z nich do tej pory się nie sprawdziła. Zero zainteresowania pacjentem. Jesteśmy zawiedzeni i rozczarowani, że tacy ludzie jak Pani doktor mają pomagać innym, skoro się do tego nie robią. Niszczą psychikę pacjenta, nie robiąc szczegółowych badań potwierdzających chorobę. Nie polecam, a sami będziemy szerokim łukiem omijać Panią doktor. Stracony czas.
+[2] Mialem umowiona na 24. 04. 2014 wizyte ktora sie nie odbyla z winy lekarza. Czekalem na wizyte przeszlo 1 godzine 45 min. Pan doktor przechodzil kolo nas cztery razy, nie byl uprzejmy nawet przeprosic za cazs oczekiwania, jego personel rowniez. Co do fachowosci i pomocy sie nie wypowiadam, natomiast sprawa kultury i traktowania badz co badz pacjenta placacego z wlasnej kieszeni niemale pieniadze pozostawia wiele do zyczenia. Wiecej kultury panie doktorze w stosunku do pacjentow, a moze poprawi",1175 385 3147 1610,6.312620162963867,True,True,[],False
+2,Ile kosztuje prywatna wizyta u lekarza według opinii pacjentów?,[3] 120 zł.,2753 599 2797 718,0.7651829719543457,True,True,[],False
+3,Co pacjenci chwalą u stomatologów i dentystów?,"[1] Pacjenci chwalą stomatologów za indywidualne podejście do każdego pacjenta (np. dr Żuchowski), serdeczność personelu, profesjonalizm w leczeniu oraz dobre relacje z innymi specjalistami.
 
-- W [1] wizyta kosztowała **120 zł**.
-- W [2] wizyta kosztowała **150 zł**.
-- W [3] wizyta również kosztowała **120 zł**.
-- W [4] wizyta z córką kosztowała **190 zł** (w 12 minut).
+[2] Pacjenci doceniają miłą atmosferę w gabinecie Skrzata, dobre leczenie zębów i współpracę z innymi lekarzami.
 
-**Odpowiedź:** Ceny prywatnych wizyt wahają się od **120 do 190 zł**, w zależności od opinii pacjentów.",2753 599 2797 718,8.967451810836792,True,True,[],False
-3,Co pacjenci chwalą u stomatologów i dentystów?,"Pacjenci chwalą u stomatologów i dentystów:
+[3] Pacjenci chwalą stomatologów za skuteczne leczenie (np. skorygowanie wysokości zwarcia), cierpliwość, delikatność oraz wyjątkowe podejście do pacjenta.
 
-- **Miłe podejście** (np. ""sympatyczny personel"", ""serdecznym człowiekiem"")
-- **Profesjonalizm i dokładność** (""bardzo dokładnym, solidnym w swoim fachu""), ""dobrze leczą zęby""
-- **Brak stresującej atmosfery** (""nie wprowadza nerwowej, stresowej atmosfery"")
-- **Współpraca z innymi specjalistami** (""planuje całościowe leczenie w powiązaniu z innymi lekarzami"", ""współpracuje z podobnymi sobie profesjonalistami"")
-- **Przytulna atmosfera gabinetu** (""Gabinet bardzo przytulny, nie odstrasza surowością wielkiej kliniki"")
-- **Efektywność leczenia** (""skorygował wysokość zwarcia mojego pokrzywionego zgryzu i zrobił to tak, że po latach cierpień przestaje mnie boleć staw skroniowo - żuchwowy i ustąpił ból głowy""), ""naprawianie zepsutego zęba było wręcz nieodczuwalne""
-- **Cierpliwość i delikatność** (""cierpliwy, delikatny"", ""zauważa odczuwanie każdego dyskomfortu i dba o jego zniesienie"")
+[4] Pacjenci cenią sobie indywidualne podejście, profesjonalizm, dobrą atmosferę w gabinecie oraz skuteczność leczenia u stomatologów i dentystów.",1912 2979 889 3064,3.270231008529663,True,True,[],False
+4,Na co skarżą się pacjenci w opiniach o ginekologach?,"[1] Pacjenci skarżą się, że lekarka nie poświęciła im wystarczająco dużo czasu podczas wizyty (5 minut), nie wyjaśniła żadnych kwestii i odpowiadała lakonicznie. Brakowało wywiadu ginekologiczno-położniczego oraz ogólnego czy rodzinnego. Nie interesowała się również chorobami przewlekłymi ani przyjmowanymi lekami.
 
-Nie ma w tekście wzmianki o negatywnych cechach, ale pacjentki zwracają uwagę na indywidualne reakcje ciała (np. ""Ciało każdej z nas reaguje inaczej"").",1912 2979 889 3064,19.5767560005188,False,False,[],False
-4,Na co skarżą się pacjenci w opiniach o ginekologach?,"Pacjenci skarżą się głównie na:
-- **Brak czasu** (np. ""wizyta trwała jakieś 5 minut"")
-- **Niewystarczające wyjaśnienia** (""nic nie wytłumaczyła"")
-- **Lakoniczne odpowiedzi** (""odpowiadała bardzo lakonicznie"")
-- **Brak zainteresowania pacjentem** (""miała wrażenie, jakby pacjenci byli dla niej złem koniecznym"")
-- **Brak wywiadu medycznego** (np. brak pytań o choroby, ciąże, leki)
-- **Niedelikatność podczas badania** (np. ""Bardzo niedelikatna"", ""traumatyczne badanie"")
-- **Traktowanie pacjenta jak idiotę** (""nie ma szans na dialog"", ""kwitowała dziwnym uśmieszkiem"")
-- **Nadmierne opłaty** (np. ""informacja o odpłatności cytologii po fakcie"")
-- **Nieprofesjonalne zachowanie** (""trauma wychodząc z jej gabinetu"", ""zachowywała się nie profesjonalnie"").
+[2] Pacjenci skarżą się na brak delikatności podczas badania ginekologicznego, traktowanie ich jak idiotów oraz brak możliwości dialogu. Dodatkowo, pacjentka została poinformowana o odpłatności za badanie cytologiczne po fakcie.
 
-W niektórych opiniach pacjenci zwracają też uwagę na brak komunikacji i niekompetencję lekarza, co prowadzi do niezadowolenia i traumatycznych doświadczeń.",2747 2778 687 2762,17.38326072692871,False,False,[],False
-5,Jak pacjenci porównują wizyty prywatne z wizytami na NFZ?,"Pacjenci często porównują wizyty prywatne do wizyt na NFZ, zwracając uwagę na różnice w podejściu i komforcie. W opiniach [1] i [4] podkreśla się, że przy wizytach prywatnych oczekują bardziej indywidualnego podejścia i prywatności, podczas gdy w ramach NFZ wizyty są szybkie i ""standardowe"".
+[3] Pacjentka uważa, że lekarz powinien informować pacjenta o jego stanie zdrowia i nie powinna wymagać od niego zadawania pytań.
 
-W [2] pacjentka opisuje, że mimo wiedzy lekarza (NFZ), brak czasu i brak empatii (""odbębnienie wizyt"") sprawia, że czuje się niekomfortowo.
+[4] Pacjenci skarżą się na nieprofesjonalne zachowanie lekarki, brak delikatności podczas badania oraz traktowanie ich jak idiotów. Dodatkowo, pacjentka miała traumatyczne doświadczenia związane z wizytą u tej ginekolog.",2747 2778 687 2762,4.446070671081543,True,True,[],False
+5,Jak pacjenci porównują wizyty prywatne z wizytami na NFZ?,"[1] [2] Pacjenci prywatnie oczekują bardziej indywidualnego podejścia, podczas gdy wizyty na NFZ są szybkie i krótkie.
 
-[3] wskazuje na podobne problemy z czasem i brakiem przestrzeni na rozmowę w ramach NFZ.
+[3] [4] Wizyty prywatne mogą być dłuższe i bardziej komfortowe (np. więcej czasu na rozmowę), ale wizyty na NFZ są szybsze i tańsze.",944 1632 3223 1795,1.7325880527496338,True,True,[],False
+6,Jak lekarze według opinii podchodzą do dzieci i ich rodziców?,"[1] Wizyta neutralna. Lekarz wzbudza zaufanie, zobaczymy jak będzie przebiegało leczenie i interpretacja dalsza wyników badań. Ma dużo do powiedzenia, w sumie jest specjalista w tej dziedzinie. Jeśli chodzi o wysłuchanie rodziców dziecka to neutralnie, na początku słucha, a potem poczuła się zignorowana przez dr.
 
-Podsumowując:
-Pacjenci prywatni oczekują bardziej indywidualnego podejścia i prywatności, podczas gdy wizyty NFZ często są szybkie i ""standardowe"", co może prowadzić do poczucia braku empatii i komfortu (np. [1], [2]).",944 1632 3223 1795,12.573384284973145,True,True,[],False
-6,Jak lekarze według opinii podchodzą do dzieci i ich rodziców?,"Według opinii:
+[2] witam, niedawno bylam na pierwszej wizycie u Pani Doktor, zgodze sie z poprzedniczkami ze stara sie sporo wytlumaczyc rodzicom, natomiast uwazam ze niestety brak Pani Doktor podejscia do dzieci, jako specjalista dzieciecy mysle ze powinna wykazac sie wiekszym zrozumieniem dla malego pacjenta. Zwazajac na charakter badan w gabinecie uwazam ze potrzeba sporo delikatnosci w podejsciu do dziecka w czasie badania. Jesli chodzi o skutecznosci leczenia narazie nie jestesmy w stanie sie wypowiedziec, zobaczymy.
 
-- **Lekarze wzbudzają zaufanie** ([1]), ale podejście do dzieci jest mieszane.
-- **Niektórzy lekarze mają dobre relacje z dziećmi** ([3]) - np. Pan doktor, który był ciepły i humorystyczny wobec 9-miesięcznego synka.
-- **Inni lekarze nie wykazują wystarczającego zrozumienia dla małych pacjentów** ([2]) - np. Pani Doktor, która według opinii miała brak podejścia do dzieci jako specjalista dziecięcy.
-- **W niektórych przypadkach lekarze są neutralni lub nawet krytyczni wobec rodziców i poprzednich specjalistów** ([4]).
+[3] Nie wiem dlaczego pisze się o słabym podejściu Pana doktora do dzieci. Mój 9 - miesięczny synek był nim zachwycony. Pan doktor odnosił się do synka bardzo ciepło i z humorem. Dzięki wizycie u Pana doktora rozwiała m swoje wątpliwości co do stanu zdrowia dziecka, bardzo dokładnie bowiem wszystko mi wytłumaczył. Wydaje mi się kompetentną osobą o dużej wiedzy i doświadczeniu.
 
-Podsumowując:
-Niektórzy lekarze mają dobre podejście do dzieci (np. [3]), ale inni nie wykazują wystarczającego zrozumienia (np. [2]) lub są krytyczni w stosunku do rodziców (np. [4]).",2666 1372 2941 247,12.635883092880249,True,True,[],False
-7,Dlaczego pacjenci nie polecają swojego lekarza?,"Pacjenci nie polecają swojego lekarza głównie z następujących powodów (na podstawie fragmentów opinii):
+[4] Pani doktor przeprowadziła pobieżne badanie dziecka, nie była również zbytnio zainteresowana tym co miała m do",2666 1372 2941 247,5.957788944244385,True,True,[],True
+7,Dlaczego pacjenci nie polecają swojego lekarza?,"[1] **Dlaczego nie polecam Pani doktor**: 1) **Rozmowa z pacjentem** - brak wyjaśniania wyników badań, 2) **Reumatologia** - wątpliwości co do diagnozy, 3) **Czas wizyty** - zbyt krótki.
 
-1. **Brak komunikacji** - Pacjenci skarżą się, że lekarz używa zbyt skomplikowanej terminologii i nie tłumaczy wyników badań w sposób zrozumiały ([1]).
-2. **Niepewność diagnostyczna** - Lekarze często nie są pewni swoich diagnoz lub zmieniają je wielokrotnie bez konkretnych podstaw ([3], [4]).
-3. **Brak empatii i profesjonalizmu** - Pacjenci odczuwają brak zainteresowania ich stanem zdrowia oraz brak kompetencji w leczeniu ([1], [2], [4]).
-4. **Niewystarczająca ilość czasu** - Lekarze poświęcają mało czasu na wizytę, co utrudnia skuteczne leczenie ([2]).
-5. **Złe zarządzanie czasem** - Lekarze nie dotrzymują umówionych terminów wizyt ([3]).
+[2] **Nie mogę polecić tego lekarza**: **Brak czasu pacjenta**, **Zmienne diagnozy**, **Niska empatia**.
 
-Podsumowując, pacjenci nie polecają lekarzy głównie z powodu braku komunikacji, niepewności diagnostycznej, braku empatii oraz niewystarczającej ilości czasu poświęconego na wizytę.",12 579 1175 109,14.719700813293457,True,True,[],False
-8,W jakich sytuacjach lekarz nie postawił właściwej diagnozy?,"Lekarz nie postawił właściwej diagnozy w następujących sytuacjach:
+[3] **Pani doktor jest miła i uprzejma tylko prywatnie**, **W szpitalu brak dotrzymywania słowa**, **Niedokładne diagnozy**, **Brak zainteresowania pacjentem**.
 
-- **[1]**: Diagnoza była ""nijaka"" (może być schorzenie A, B lub C), ale leki nie pomogły.
-- **[2]**: Diagnoza była ""zupełnie nie trafiona"", a źle dobrane leki wymagały późniejszej konsultacji z innym lekarzem.
-- **[4]**: Pan doktor wystawił diagnozę zupełnie inną niż inni lekarze (w tym przypadku konsultację i ew. laparoskopii), ale wywiad lekarski był wyjątkowo krótki i mało profesjonalny.
+[4] **Rekomendacja negatywna**: **Brak profesjonalizmu i empatii**, **Niska jakość wizyty**.",12 579 1175 109,4.189144849777222,True,True,[],False
+8,W jakich sytuacjach lekarz nie postawił właściwej diagnozy?,"[1] Wizyta odbyła się w czerwcu 2016, na której uprzedził em lekarza, że przez ostatnie parę lat był em u różnych specjalistów i wykluczyli takie, a takie schorzenia. Diagnoza lekarza była moim zdaniem nijaka - zdiagnozował, że może to być schorzenie A, lub B, ale zapiszemy leki na A, B i na wszelki wypadek na C. Nic nie pomogło z kupionych leków. Wizytę oceniam jako drogą, leki również. Mimo pozytywnych opinii, lekarz nie poradził sobie z leczeniem mojego schorzenia.
 
-W tych przypadkach pacjent nie otrzymał odpowiedniej pomocy medycznej lub diagnoza była błędna.",1308 2048 2126 496,9.797302007675171,True,True,[],False
-9,Jakie skutki uboczne szczepionki przeciw COVID-19 opisują pacjenci?,Nie wiem.,2974 2919 482 2438,2.59684681892395,False,False,[],True
-10,Jaka będzie jutro pogoda w Krakowie?,Nie wiem.,2010 2780 3060 771,2.3691840171813965,False,False,[],True
+[2] Zdecydowanie odradzam tego lekarza, kontakt był nie miły lekarz przemądrzały zbyt niestety pewny siebie (a to ogromny błąd), bo w moim przypadku diagnoza zupełnie nie trafiona, źle dobrane leki na szczęście trafił em na kogoś kompetentnego. Nie twierdze, że nie zna się, ale jego wiedza ma się nijak to mniemania o sobie. Generalnie odradzam bo jeśli lekarz czegoś nie jest pewien powinien się umieć przyznać do tego a nie udawać, że wie to karygodne tak niestety było w moim przypadku. To jest karygodne ponieważ błąd kosztuje zbyt dużo, a ten lekarz pozwolił sobie na takie postępowanie.
+
+[3] W czasie wizyty spotkał em się z dużą życzliwością lekarza. Nie mógł postawić ostatecznej diagnozy z uwagi na brak płytki CD z wynikami badań. Podał swój nr telefonu z prośbą gdy otrzymam badania aby je przedstawić do konsultacji celem podjęcia decyzji co dalszeego leczenia",1308 2048 2126 496,6.19252610206604,True,True,[],False
+9,Jakie skutki uboczne szczepionki przeciw COVID-19 opisują pacjenci?,"[2] ""Na pierwszą wizytę do Pana Molgi zgłosiła m się w dniu19. 01. 2018r. z powodu silnie występującego bólu tylko po lewej stronie (gardła w okolicy migdałka, połowy języka, ucha, kości policzkowej pod okiem, żuchwy, bólu w lewej części szyi ciągnącego do ramienia. Już w tym okresie występowała duża trudność z przełykaniem śliny i pokarmów. Aby zasnąć w nocy musiała m brać po 2 tabletki Ibupromu lub Diclo Duo Combi. Po wykonanym wywiadzie i badaniu uszu, nosa, gardła diagnoza: zaczerwienienie strun głosowych po lewej stronie, chyba wirus, leczenie: Clindamycin - MIP, Groprinosin. W dniu 21. 01. 2018 bóle bardzo nasilają się i promieniują intensywnie do lewego ramienia. Druga wizyta w dniu 02. 02. 2018 bóle ostre i tylko lewej strony. Powtórzenie leków Clindamycin - MIP, Groprinosin, bo wirus może przejść na płuca.. W dniu 09. 02. 2018 z tymi bólami zgłosiła m się do innego lekarza po wykonanym wywiadzie i badaniu Pan dr stwierdził: zapalenie nerwu trójdzielnego. leczenie: zastrzyki Milga""
+
+[3] ""Jestem lekarzem i",2974 2919 482 2438,6.495642185211182,True,True,[],False
+10,Jaka będzie jutro pogoda w Krakowie?,Nie wiem.,2010 2780 3060 771,0.7899737358093262,False,False,[],True

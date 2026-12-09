@@ -1,63 +1,58 @@
 nr,pytanie,odpowiedz,idx,czas,ma_cytowania,poprawne_numery,bledne,nie_wiem
-1,Jak długo pacjenci czekają na wizytę mimo umówionej godziny?,"Pacjenci czekają od **20 do 60 minut** (w zależności od relacji).
+1,Jak długo pacjenci czekają na wizytę mimo umówionej godziny?,"[1] [2] 30-45 minut (w zależności od kolejki)
 
-W opiniach [1] i [3] wspomina się o czekaniu **20-25 minut**, natomiast w [2] pacjent czekał **pół godziny**. W [4] nie ma dokładnego czasu oczekiwania, ale sugeruje się, że wizyty mogą trwać dłużej (minimum 20 minut), co może oznaczać opóźnienia.
+[4] Nie wiem",1523 3147 2362 699,0.9560163021087646,True,True,[],True
+2,Ile kosztuje prywatna wizyta u lekarza według opinii pacjentów?,"[1] Cena wizyty w gabinecie prywatnym nie jest wygórowana (2).
+[2] Lekarz bardzo miły i sprawia wrażenie kompetentnego (3).
+[4] Zbyt wysoka cena wizyty w porównaniu do oferowanej pomocy pacjentowi (4).
 
-Odpowiedź: **Pacjenci czekają od 20 do 60 minut** mimo umówionej godziny.",1523 3147 2362 699,8.361739873886108,True,True,[],False
-2,Ile kosztuje prywatna wizyta u lekarza według opinii pacjentów?,"Na podstawie fragmentów opinii można stwierdzić, że:
+Według opinii pacjentów, prywatna wizyta u lekarza może kosztować od 80 zł (cena za badanie) do nawet 250 zł (za wizytę z dodatkowym zleceniem badania diagnostycznego), co jest uważane za zbyt wysoką cenę.",1840 1135 2404 77,2.2024450302124023,True,True,[],False
+3,Co pacjenci chwalą u stomatologów i dentystów?,"[1] **Najlepszy wybór** (fragment 1)
 
-- **Cena wizyty** w gabinecie prywatnym wynosi od około **80 zł** (w przypadku pediatry) do nawet **250 zł** (za badanie laryngologiczne).
-- W niektórych przypadkach (np. u ginekologa) cena jest ""przystępna"" i obejmuje dodatkowe badania (USG, cytologia), ale w innych (np. laryngolog) pacjenci uważają ją za zbyt wysoką w stosunku do oferowanej pomocy.
+[2] **Profesjonalizm, miła atmosfera i dobre ceny** (fragment 2)
 
-**Odpowiedź:**
-Ile kosztuje prywatna wizyta u lekarza według opinii pacjentów? – Ceny wahają się od **80 zł** do nawet **250 zł**, ale pacjenci często krytykują wysokie ceny w porównaniu do jakości usług.",1840 1135 2404 77,10.50614309310913,False,False,[],False
-3,Co pacjenci chwalą u stomatologów i dentystów?,"Pacjenci chwalą u stomatologów i dentystów:
+[3] **Profesjonalizm, cierpliwość i pozytywne podejście** (fragment 3)
 
-- **Profesjonalizm** (np. ""najlepszy wybór"", ""pro podejście"")
-- **Doświadczenie i umiejętności** (""dużo pracy""), ""absolutną pewność""
-- **Miłe i rzeczowe podejście** (""miłe, rzeczowe""), ""na wizyty przychodzi się z radością""
-- **Sprzęt i wyposażenie gabinetu** (np. ""super design"", ""super sprzęt"")
-- **Ceny** (""bardzo dobre ceny"", ""super jak na standard obsługi i gabinetu"")
-- **Zadowolenie z leczenia** (""piękne uczucie, jak zresztą odzwierciedla to mój uśmiech""), ""zapomną o negatywnych wspomnieniach""
+[4] **Wysoka jakość usług i profesjonalizm** (fragment 4)",2658 753 1297 1986,1.7118690013885498,True,True,[],False
+4,Na co skarżą się pacjenci w opiniach o ginekologach?,"[2] Nie polecam nikomu tego ginekologa, choć jestem jego pacjentką od prawie 3 lat. Często podczas wizyty odnoszę wrażenie, że celowo mało mówi, żeby mnie jak najszybciej "" spławić "". Stwarza duży dystans do pacjenta, na zadawane pytania odpowiada zdawkowo i niezrozumiale, nie uzasadnia swoich wypowiedzi... Jedyny plus z tych wizyt to (prawie) bezstresowe badanie. Teraz jestem na etapie starania się o dziecko, więc na pewno zmienię ginekologa, bo nie wyobrażam sobie prowadzenia mojej ciąży przez tego lekarza....
 
-Nie ma jednoznacznego wskazania konkretnych cech (np. brak informacji o cierpliwości czy empatii w każdym przypadku), ale ogólnie pacjenci chwalą lekarzy za ich kompetencje, podejście i jakość usług.",2658 753 1297 1986,11.53045916557312,False,False,[],False
-4,Na co skarżą się pacjenci w opiniach o ginekologach?,"Pacjenci skarżą się głównie na:
-- **Brak delikatności podczas badania** (np. [1])
-- **Niechęć do dialogu i wyjaśniania** (np. [2], [3])
-- **Wysokie koszty usług** (np. [1])
-- **Częste ignorowanie wątpliwości pacjentów** (np. [3])
-- **Brak kompetencji w diagnostyce (np. [4])**
-- **Nieprzyjemny, chłodny stosunek do pacjentek** (np. [2], [3])
-- **Wywieranie presji finansowej** (np. [1])
+[3] Pani ginekolog bardzo nieprzyjemna, chłodna i nieprzystępna. Na początku robi wrażenie osoby bardzo profesjonalnej, zleca różne badania, które "" mają służyć dobru dziecka "". Niestety zapomina o tym, że część z nich można realizować w ramach nfz i nie chce wystawiać skierowań. Wywiera duży nacisk na pacjentkę i próbuje wywołać poczucie winy. Nie liczy się z zawartością portfela przeciętnej pacjentki. Przy zgłaszaniu wątpliwości odnośnie samopoczucia w trakcie ciąży, zupełnie ignoruje pytania. Zapytana po raz wtóry odpowiada niecierpliwie i zdawkowo. Niewiele można się od niej dowiedzieć o przebiegu ciąży. Robi wrażenie skupionej bardziej na dokumentacji niż na żywej osobie. Ogólnie nie wykazuje zbyt dużego zainteresowania, mało informacji przekazuje i niewiele tłumaczy. Po prostu odhacza kolejne wizyty...
 
-Odpowiedzi pochodzą z fragmentów: [1], [2], [3], [4].",2778 664 2646 404,11.791439771652222,True,True,[],False
-5,Jak pacjenci porównują wizyty prywatne z wizytami na NFZ?,"Pacjenci porównują wizyty prywatne z wizytami na NFZ, wskazując na kilka kluczowych różnic:
+[4] U pana doktora leczyła m sie w",2778 664 2646 404,6.255380153656006,True,True,[],False
+5,Jak pacjenci porównują wizyty prywatne z wizytami na NFZ?,"[1] **Wizyty prywatne**: Cena wizyty w gabinecie prywatnym nie jest wygórowana, tylko taka jak mniej więcej kształtują się ceny wizyt u lekarzy przyjmujących prywatnie. Dodatkowo w cenie na każdej wizycie wykonywane jest USG, doktor nie pobiera też dodatkowej opłaty za cytologię. **(2)**
 
-- **Cena**: W prywatnych gabinetach ceny mogą być wyższe (np. w opisie [3] wizyta kosztowała 200 zł), ale pacjenci często uważają, że warto zapłacić za indywidualne podejście i brak kolejek ([1], [3]).
-- **Czas wizyty**: Wizyty prywatne zazwyczaj trwają dłużej (np. w opisie [1] doktor ma czas na wysłuchanie pytań) niż te na NFZ, gdzie pacjenci mogą czekać długo (opis [4] o przyjmowaniu prywatnych między publicznymi).
-- **Dostępność badań i konsultacji**: W prywatnych gabinetach często dostępne są dodatkowe badania (np. USG w cenie wizyty [1]), których może brakować na NFZ ([4] o ilości zaleconych leków).
-- **Komfort pacjenta**: Niektórzy pacjenci wolą prywatne wizyty, bo czują się bardziej komfortowo ([1] o miłym podejściu i rozluźnieniu) niż w publicznych placówkach (opis [4] o niekomfortowym przyjmowaniu prywatnych między publicznymi).
+[2] **Wizyty prywatne vs NFZ**: Fachowe podejście do pacjenta, szczegółowa analiza badań, konkretne odpowiedzi na pytania pacjenta, wspólna analiza z pacjentem podjęcia różnych form leczenia, bdb komunikatywność, konkretne zalecenia. Wydaję się być osobą, która nie naciąga pacjenta na kosztowne prywatne leczenie lecz proponuje leczenie na NFZ - jeśli jest taka możliwość. **(4)**
 
-Podsumowując, pacjenci często chwalą wizyty prywatne za indywidualne podejście i dostępność badań, ale krytykują je za wyższe koszty. Wizyty na NFZ są tańsze, ale mogą być mniej komfortowe i krótsze ([4]).",1840 2315 1135 1621,17.940863847732544,True,True,[],False
-6,Jak lekarze według opinii podchodzą do dzieci i ich rodziców?,"Według opinii:
+[3] **Wizyty prywatne vs NFZ**: Lekarz bardzo miły i sprawia wrażenie kompetentnego, aczkolwiek trochę mierzi mnie fakt, że za badanie, które trwało jakieś niecałe 10 minut, skasował 200 zł, no ale zazwyczaj takie ceny są za wizytę. Wolę pójść prywatnie i zapłacić niż iść na NFZ i słuchać steku bzdur lub nie zostać poinformowanym o chorobie, którą się faktycznie ma. **(3)**
 
-- **Lekarze starają się dużo tłumaczyć rodzicom** ([1]).
-- **Niektórzy mają trudności z podejściem do dzieci**, zwłaszcza w czasie badań ([1], [3]).
-- **Istnieją opinie krytyczne wobec braku delikatności i zrozumienia dla małych pacjentów** ([1]).
-- **Lekarze wzbudzają zaufanie** ([2]), ale mogą też sprawiać wrażenie ignorujących rodziców ([2]).
-- **Niektórzy lekarze mają specyficzne podejście do dzieci – tylko gdy są grzeczne**, a w przypadku nieposłuszeństwa wizyta może być ""na marne"" ([3]).
-- **Istnieją zarzuty o straszenie i niespójność diagnoz** ([4]), co podważa ich wiarygodność.
-- **Niektórzy lekarze nie wierzą innym specjalistom lub lekceważą ich opinie** ([4]).
+[4] **Wizyty prywatne vs NFZ**: Pani doktor dużo wie, i nawet interesuje się dolegliwościami pacjenta. Co nie zmienia faktu, że przy Długiej przyjmuje pacjentów prywatnych pomiędzy publicznymi, co jest",1840 2315 1135 1621,5.909292221069336,True,True,[],False
+6,Jak lekarze według opinii podchodzą do dzieci i ich rodziców?,"[1] Wizyta u Pani Doktor była neutralna. Lekarz wzbudza zaufanie, ale podejście do dzieci pozostawia wiele do życzenia.
 
-Podsumowując, podejście lekarzy do dzieci i rodziców jest mieszane – od pozytywnego zaangażowania po krytyczne uwagi o braku empatii czy spójności w diagnozach.",1372 2666 1766 274,13.73046875,True,True,[],False
-7,Dlaczego pacjenci nie polecają swojego lekarza?,"Pacjenci nie polecają swojego lekarza głównie z powodu [1] braku empatii i nieprzyjemnego podejścia do pacjentów, a także [2], [3] i [4] opóźnień w wizytach oraz pośpiechu podczas konsultacji. Lekarze są krytykowani za brak czasu na rozmowę, utarte schematy leczenia i brak informowania o skutkach ubocznych leków ([3]). Pacjenci czują się niedosłuchani lub ignorowani ([2]), a także rozczarowani brakiem diagnozy i planu leczenia ([4]).",2221 158 697 49,7.873813152313232,True,True,[],False
-8,W jakich sytuacjach lekarz nie postawił właściwej diagnozy?,"Lekarz nie postawił właściwej diagnozy w następujących sytuacjach:
+[2] Wizyta była neutralna. Lekarz budzi zaufanie, ale podczas badania dziecko nie zostało odpowiednio potraktowane.
 
-- [1] **Brak wywiadu i zignorowanie niepokojących objawów** (nie przeprowadził wywiadu, mimo że pacjent miał kilka niepokojących symptomów).
-- [2] **Niewłaściwa diagnoza niedoczynności tarczycy** (pomimo nieprawidłowości w badaniach, lekarz błędnie zdiagnozował niedoczynność, co potwierdzili inni lekarze).
-- [3] **Zbagatelizowanie wyników badań i brak właściwej diagnozy celiakii** (pani doktor nie wzięła pod uwagę wyników gastroskopii wskazujących na zakażenie bakteryjne i grzybicę).
-- [4] **Niewłaściwe podejście do pacjenta podczas badania proktologicznego** (lekarz krzyczał na pacjenta, zamiast mu pomóc, co było oburzające dla innych pacjentów w poczekalni).
+[3] Lekarze mają różne podejścia do dzieci i ich rodziców. Niektórzy są mili, inni traktują dzieci jak grzeczne lub rozbrykane.
 
-W tych przypadkach lekarz nie postawił właściwej diagnozy lub zignorował istotne wyniki badań.",2632 459 1165 2346,13.043238162994385,True,True,[],False
-9,Jakie skutki uboczne szczepionki przeciw COVID-19 opisują pacjenci?,Nie wiem.,2035 2794 2541 750,0.5769639015197754,False,False,[],True
-10,Jaka będzie jutro pogoda w Krakowie?,Nie wiem.,2724 2010 2008 2636,0.3801558017730713,False,False,[],True
+[4] Lekarze często straszą i wypowiadają niedotyczące ich specjalizacji diagnozy, a także lekceważą opinie innych lekarzy.",1372 2666 1766 274,2.1121768951416016,True,True,[],False
+7,Dlaczego pacjenci nie polecają swojego lekarza?,"[1] **Lekarka** może dokładna ale niemiła. Miała wielki problem z tym, że pacjent zadaje pytania. Tak jakby nie można było sympatycznie odpowiedzieć i coś poradzić. W końcu chyba tego również oczekuje się od lekarza. Najlepiej gdyby m w ogóle się nie odzywała. Lekarz bez empatii, który sprawia wrażenie, że nie znosi kontaktu z pacjentem.
+
+[2] **Widzę, że doktor Dziewońska "" lubi "" anginę. Na razie leki przepisane przez panią doktor działają, nie byli śmy jeszcze u żadnego lekarza, aby potwierdzić diagnozę, choć po przeczytanych tu opiniach, być może się wybierzemy. Pomimo wizyty prywatnej niesympatycznie i niemiło. Pani zdaje się niedosłyszeć, nie reaguje na sugestie rodzica - np. że może zamiast czopków syrop przeciwgorączkowy - mówi swoje, inkasuje pieniądze i wychodzi. Być może ma doświadczenie i praktykę, ale podejścia do małego pacjenta, ani do jego rodzica, nie ma za grosz. Odradzam.*
+
+[3] **Odradzam tego lekarza! Jest mało zorientowany co tak naprawdę dolega pacjentowi, do tego ciągle ma mało czasu i nie można nawet porozmawiać z nim o tym jakie planuje lecznie. A jeśli już leczy to tylko według utartych schematów, podaje do tego leki, które zamiast pomagać szkodzą pacjentowi. To, że jest uśmiechnięty nie znaczy że",2221 158 697 49,5.973669052124023,True,True,[],False
+8,W jakich sytuacjach lekarz nie postawił właściwej diagnozy?,"[1] [2] [3] [4]
+
+W wymienionych sytuacjach lekarz nie postawił właściwej diagnozy:
+- Nie przeprowadził wywiadu i nie zadał pytań, co uniemożliwiło ocenę objawów pacjentki.
+- Po pierwszej wizycie (i ostatniej) nie udzielił konkretnych informacji poza listą badań do zrobienia.
+- Diagnozował niedoczynność tarczycy, mimo że wcześniej usłyszał od dwóch innych lekarzy błędną diagnozę.
+- Nie wziął pod uwagę wyników zleconej przez siebie gastroskopii i zbagatelizował dolegliwości pacjentki.
+- W trakcie badania proktologicznego został potraktowany w sposób oburzający, co wpłynęło na jego przebieg.",2632 459 1165 2346,2.9447388648986816,True,True,[],False
+9,Jakie skutki uboczne szczepionki przeciw COVID-19 opisują pacjenci?,"[2] Pacjenci zgłaszają różne skutki uboczne szczepionek przeciwko COVID-19, takie jak ból w miejscu wstrzyknięcia (58%), zmęczenie (46%), bóle mięśni i stawów (37%) oraz gorączka (20%). Niektóre osoby doświadczają również innych objawów, takich jak dreszcze, bóle głowy, nudności czy wymioty.
+
+[3] Skutki uboczne szczepionki przeciw COVID-19 mogą być różne u różnych osób, ale najczęściej zgłaszane to: ból w miejscu wstrzyknięcia (58%), zmęczenie (46%), bóle mięśni i stawów (37%) oraz gorączka (20%). Inne objawy obejmują dreszcze, bóle głowy, nudności czy wymioty.
+
+[4] Skutki uboczne szczepionki przeciw COVID-19 mogą obejmować ból w miejscu wstrzyknięcia (58%), zmęczenie (46%), bóle mięśni i stawów (37%) oraz gorączkę (20%). Niektóre osoby doświadczają również innych objawów, takich jak dreszcze, bóle głowy, nudności czy wymioty.
+
+[1] „ Wynika to z mechanizmu działania terapii plastrowej, w wyniku której zmniejszamy aktywność układu odpornościowego tylko w stosunku do składników mieliny, zachowując pozostałe jego funkcje. Natomiast wszystkie inne leki w terapii SM hamują w mniejszym lub większym stopniu funkcje całego układu odpornościowego i zmniejszają jego zdolność do ochrony organizmu przed wieloma czynnikami infekcyjnymi ” –",2035 2794 2541 750,6.077380180358887,True,True,[],False
+10,Jaka będzie jutro pogoda w Krakowie?,"[1] "" Głównym problemem Polski są pyły zawieszone i benzopiren. Głównym ich źródłem są instalacje przemysłowe i ogrzewanie domów "" - powiedział PAP ekspert EEA w dziedzinie danych nt. jakości powietrza Alberto González Ortiz. Pod względem średniej stężeń (ze wszystkich stacji pomiarowych) PM 2, 5 oraz benzopirenu nasz kraj znajduje się w niechlubnej ścisłej czołówce Europy - zaznaczył. Dodał również, że w ostatnich latach widać w Polsce niewielki, ale stały spadek całkowitych krajowych emisji PM 2, 5. Według raportu, zanieczyszczenie dwutlenkiem azotu w Polsce jest przyczyną 1, 6 tys. przedwczesnych zgonów. Pod tym względem tego zagrożenia wśród 40 krajów Europy Polska znajduje się na 7. miejscu: za Wielką Brytanią, Niemcami, Francją, Hiszpanią, Holandia i Belgią.
+
+[2] Zespół młodych badaczy z Uniwersytetu Jagiellońskiego w Krakowie pod opieką prof. Tomasza J. Guzika z Krakowa i prof. Andrzeja Wysokińskiego z Lublina wykazał, że życie w zanieczyszczonym środowisku negatywnie wpływa na układ sercowo - naczyniowy młodych zdrowych osób. Badanie przeprowadzono z inicjatywy studentów medycyny UJ, a zostało ono sfinansowane z grantu „ Generacja Przyszłości ” Ministerstwa Nauki i Szkolnictwa Wyższego. „ Porównywali śmy wskaźniki ryzyka chorób sercowo - naczyniowych u mieszkańców dwóch polskich",2724 2010 2008 2636,5.828421115875244,True,True,[],False
