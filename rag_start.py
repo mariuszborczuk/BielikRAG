@@ -23,6 +23,33 @@ POQUAD_URL = "https://huggingface.co/datasets/clarin-pl/poquad/resolve/main/poqu
 
 # ---------------------------------------------------------------- dane
 
+POLEMO_MD5 = "4293782aaaf48de168e133ab706cce59"   # oryginalny polemo.csv (8216 wierszy, 6 kolumn)
+
+
+def _wczytaj_polemo_csv(plik):
+    """Wczytuje polemo.csv; przy uszkodzonym pliku podaje czytelny komunikat zamiast ParserError."""
+    import hashlib
+
+    if not os.path.exists(plik):
+        raise FileNotFoundError(f"brak pliku {plik!r}: trzymaj polemo.csv w tym samym folderze co notatnik")
+    try:
+        return pd.read_csv(plik, encoding="utf-8")
+    except (pd.errors.ParserError, UnicodeDecodeError) as blad:
+        try:   # wolniejszy parser radzi sobie z częścią problemów (inne separatory, końce linii)
+            df = pd.read_csv(plik, encoding="utf-8-sig", sep=None, engine="python")
+            if {"domena", "nastroj", "tekst"} <= set(df.columns):
+                return df
+        except Exception:
+            pass
+        with open(plik, "rb") as f:
+            md5 = hashlib.md5(f.read()).hexdigest()
+        raise RuntimeError(
+            f"Plik {plik!r} jest uszkodzony albo zmieniony ({blad}).\n"
+            f"Suma MD5 pliku: {md5}, oryginał: {POLEMO_MD5}.\n"
+            "Podmień polemo.csv na oryginalny plik z paczki projektu (ok. 16,7 MB) i nie otwieraj go w Excelu/Numbers."
+        ) from None
+
+
 def wczytaj_dane(zbior="polemo", domena="medycyna", plik=None):
     """Zwraca parę (baza, pytania_wzorcowe).
 
@@ -35,7 +62,7 @@ def wczytaj_dane(zbior="polemo", domena="medycyna", plik=None):
     zbior="wlasny": plik CSV w UTF-8 z kolumną `tekst`, domyślnie moje_dane.csv
     """
     if zbior == "polemo":
-        df = pd.read_csv(plik or "polemo.csv", encoding="utf-8")
+        df = _wczytaj_polemo_csv(plik or "polemo.csv")
         baza = df[df.domena == domena].reset_index(drop=True)
         if baza.empty:
             raise ValueError(f"brak dziedziny {domena!r}; dostępne: {sorted(df.domena.unique())}")
