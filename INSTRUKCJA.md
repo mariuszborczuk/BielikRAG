@@ -1,6 +1,6 @@
 # Projekt RAG z Bielikiem: instrukcja
 
-Spis treści: 1. O projekcie · 2. Kod · 3. Uruchomienie · 4. Źródła · **5. $$$ Do zrobienia przez zespół**
+Spis treści: 1. O projekcie · 2. Kod · 3. Uruchomienie · 4. Źródła ·  Do zrobienia przez zespół
 
 ---
 
@@ -49,7 +49,7 @@ koduje bez przedrostka. Baseline MiniLM był uczony na parafrazach, nie na parac
 
 ### Pytania
 
-10 pytań głównych (ustalonych przed eksperymentami) i 4 odłożone (użyte raz, na końcu, dla baseline'u i najlepszego wariantu).
+10 pytań głównych (ustalonych przed eksperymentami) i 4 odłożone (użyte raz, na końcu, dla wariantu baseline i najlepszego wariantu).
 Typy: konkretne, ogólny obraz, porównanie, negacja, brak odpowiedzi w zbiorze. Pełna lista: tabela "Zestaw pytań" w notatniku.
 
 ### Ocena (kryteria ustalone przed ocenianiem)
@@ -64,13 +64,18 @@ Typy: konkretne, ogólny obraz, porównanie, negacja, brak odpowiedzi w zbiorze.
 `p` jest wspólne dla wszystkich modeli (te same fragmenty), wierność i trafność ocenia się osobno dla każdego modelu.
 Oceny są w komórkach `OCENY_P` i `OCENY_WT` (jeden wiersz = jedna ocena, kolumna `uwaga` = co nie zgadza się z fragmentami).
 
+**Dwie osoby oceniające.** Każda osoba oceniła wszystkie 96 odpowiedzi (3 modele x 32) osobno. Rozbieżności są w tabeli
+`ROZBIEZNOSCI` (wierność i trafność) i `ROZBIEZNOSCI_P` (trafność fragmentów) z ocenami obu osób, oceną uzgodnioną i powodem;
+w `OCENY_WT` i `OCENY_P` są oceny uzgodnione. Przed uzgodnieniem: zgodność 96.4% (185 z 192 ocen), kappa Cohena 0.94,
+kappa ważona kwadratowo 0.96. Rozbieżności dotyczyły głównie granicy między 1 a 2 (drobne uogólnienia, mylenie specjalności lekarza).
+
 ### Wyniki (z zapisanych odpowiedzi)
 
 | wariant | model | precision@4 | wierność | trafność | czas [s] |
 |---|---|---|---|---|---|
 | baseline | 1.5b | 0.88 | 0.90 | 1.00 | 3.5 |
 | baseline | 4.5b | 0.88 | 1.30 | 1.70 | 10.6 |
-| baseline | 11b | 0.88 | 1.70 | 2.00 | 22.1 |
+| baseline | 11b | 0.88 | 1.60 | 2.00 | 22.1 |
 | mmlw | 1.5b | 0.88 | 1.40 | 1.30 | 4.3 |
 | mmlw | 4.5b | 0.88 | 1.40 | 1.90 | 10.6 |
 | mmlw | 11b | 0.88 | 1.60 | 2.00 | 27.2 |
@@ -80,12 +85,14 @@ Oceny są w komórkach `OCENY_P` i `OCENY_WT` (jeden wiersz = jedna ocena, kolum
 | baseline_odlozone | 1.5b | 0.42 | 0.75 | 0.50 | 4.3 |
 | baseline_odlozone | 4.5b | 0.42 | 1.50 | 1.25 | 8.8 |
 | baseline_odlozone | 11b | 0.42 | 1.50 | 1.75 | 22.1 |
-| mmlw_odlozone | 1.5b | 0.50 | 1.25 | 1.00 | 5.2 |
-| mmlw_odlozone | 4.5b | 0.50 | 1.25 | 1.50 | 7.9 |
-| mmlw_odlozone | 11b | 0.50 | 1.75 | 1.75 | 24.9 |
+| mmlw_odlozone | 1.5b | 0.42 | 1.00 | 1.00 | 5.2 |
+| mmlw_odlozone | 4.5b | 0.42 | 1.25 | 1.50 | 7.9 |
+| mmlw_odlozone | 11b | 0.42 | 1.50 | 1.75 | 24.9 |
 
-Najlepszy wariant wyszukiwania: `mmlw` (wybrany na 10 pytaniach głównych). Najlepszy model generujący: Bielik 11B (najwyższa wierność
-i trafność, "Nie wiem." na 6/6 pytań bez odpowiedzi), ale ok. 2,5 raza wolniejszy od 4.5B. Bielik 1.5B prawie nigdy nie mówi "nie wiem"
+Najlepszy wariant wyszukiwania: `mmlw` (wybrany na 10 pytaniach głównych: lepszy od wariantu baseline dla 1.5B i 4.5B;
+dla 11B oba warianty mają wierność 1.6 i trafność 2.0). Na pytaniach odłożonych `precision@4` jest równe (0.42): MiniLM mylił
+ortopedę z ortodontą, a MMLW podał opinię o rehabilitancie. Najlepszy model generujący: Bielik 11B (najwyższa albo równa
+najwyższej wierność i trafność w każdym wariancie, "Nie wiem." na 6/6 pytań bez odpowiedzi), ale ok. 2,5 raza wolniejszy od 4.5B. Bielik 1.5B prawie nigdy nie mówi "nie wiem"
 i w jednym przypadku zmyśla dane.
 
 ---
@@ -118,8 +125,8 @@ Każdy wynik jest wyświetlany jako tabela z tytułem, więc notatnik można wyd
 | 0 | importy, wyszukanie folderu projektu, konfiguracja, połączenie z LM Studio | "Konfiguracja" |
 | 1 | wybór modelu i przewidywania | "Tabela przewidywań" |
 | 2 | wczytanie `polemo.csv` (dziedzina medycyna), przegląd próbki | "Dane", "Próbka 6 dokumentów" |
-| 3 | indeks MiniLM, funkcje potoku RAG, test na jednym pytaniu | "Indeks baseline'u", "Test baseline'u" |
-| 4 | zestaw pytań, oceny ręczne, odpowiedzi i wyniki baseline'u | "Zestaw pytań", "baseline: odpowiedzi", "Wyniki baseline'u" |
+| 3 | indeks MiniLM, funkcje potoku RAG, test na jednym pytaniu | "Indeks baseline (MiniLM)", "Test wariantu baseline" |
+| 4 | zestaw pytań, oceny ręczne dwóch osób i ich zgodność, odpowiedzi i wyniki wariantu baseline | "Zestaw pytań", "Rozbieżności między oceniającymi", "Zgodność dwóch oceniających", "Wyniki wariantu baseline" |
 | 5 | rozszerzenie MMLW | "Porównanie indeksów", "Baseline vs MMLW" |
 | 5b | filtr po nastroju | "Macierz pomyłek słownika", "Jakość słownika", "Wszystkie warianty" |
 | 6 | pytania odłożone, porównanie 1.5B, 4.5B i 11B, analiza błędów, wnioski | "Pytania odłożone", "Porównanie modeli", "Najsłabsze odpowiedzi" |
@@ -179,7 +186,7 @@ który ma pliki w `wyniki/` (np. `*_1.5b.csv`, `*_4.5b.csv`, `*_11b.csv`); model
 
 | pamięć RAM | model | kwantyzacja | rozmiar pliku (ok.) | uwagi |
 |---|---|---|---|---|
-| od 8 GB (zalecane 16 GB) | **Bielik-4.5B-v3.0-Instruct** | Q8_0 | 5 GB | model z treści projektu; dobry kompromis jakość/szybkość, wariant **zaawansowany**; oceny w notatniku wystawiono dla obu modeli |
+| od 8 GB (zalecane 16 GB) | **Bielik-4.5B-v3.0-Instruct** | Q8_0 | 5 GB | model z treści projektu; dobry kompromis jakość/szybkość, wariant **zaawansowany**; oceny w notatniku wystawiono dla wszystkich trzech modeli |
 | podstawowy | Bielik-1.5B-v3.0-Instruct | Q8_0 | 2 GB | bardzo szybki, ale słabiej trzyma się poleceń (cytowania, "nie wiem") |
 | od 16 GB (zalecane 24 GB+) | Bielik-11B-v3.0-Instruct | Q4_K_M (lub Q8_0) | 7 GB (12 GB) | największy model do porównania; odpowiedzi kilka razy wolniejsze niż 4.5B |
 
@@ -297,22 +304,8 @@ zastępczą `lm-studio`, której LM Studio nie sprawdza.
 * `sdadas/mmlw-retrieval-roberta-base` (MMLW, S. Dadas): Apache 2.0.
 * LM Studio: <https://lmstudio.ai> (warunki użytkowania na stronie).
 
----
+### Narzędzia AI
 
-## 5. $$$ Do zrobienia przez zespół
+* **Claude Opus 5.5** (Anthropic): uproszczenie notatnika, dołączenie Bielika  do porównania i plików `wyniki/porownanie_modeli*.csv`, opis próbki danych, połącznie z lm studio. Spójność dokumentacji.
+* **Gemini carbon 4**: sprawdzenie spójności działania notatnika.
 
-Lista na koniec: wszystko, co zespół musi zrobić sam przed oddaniem. W notatniku te miejsca oznaczono `$$$` (w kolumnie `uwaga` tabel ocen albo w tekście).
-
-| # | co zrobić | gdzie |
-|---|---|---|
-| 0 | Zmienić nazwę pliku notatnika i nagłówek: `Nazwisko1, Nazwisko2` → wasze nazwiska | nazwa pliku, pierwsza komórka |
-| 1 | `baseline_odlozone` #101, fragment [1] (dok. 1501): czy to fragment o rejestracji telefonicznej (pacjentka umawiała się przez telefon, przy rejestracji nie powiedziano jej, że to tylko USG)? Jeśli nie, zmienić `p` na `[0, 0, 1, 0]` | komórka `OCENY_P` |
-| 2 | `baseline_odlozone` #103, fragment [2] (dok. 1881): czy rejestrację kliniki (termin dopiero na marzec 2018) liczyć jako "personel"? Jeśli nie, zmienić `p` na `[0, 0, 0, 0]` | komórka `OCENY_P` |
-| 3 | `mmlw_odlozone` #102, fragmenty [2] (dok. 1948, przepuklina kręgów) i [3] (dok. 3208, oddział rehabilitacji): we fragmentach nie pada słowo "ortopeda". Jeśli to nie ortopedzi, zmienić `p` na `[1, 0, 0, 0]` | komórka `OCENY_P` |
-| 4 | Model 1.5b, `mmlw` #7: sprawdzić w `polemo.csv` pełny tekst dok. 12 (fragment [1], w kontekście ucięty na "3) Pani doktor nigdy nie"). Odpowiedź podaje trzeci powód "czas wizyty - zbyt krótki". Jeśli go nie ma w tekście, zostawić wierność 1 | komórka `OCENY_WT` |
-| 5 | Każda osoba ocenia odpowiedzi osobno, potem porównać rozbieżności i wpisać uzgodnione oceny | `OCENY_P`, `OCENY_WT` |
-| 6 | Przeczytać próbkę danych (etap 2) i potwierdzić albo poprawić "Wniosek z przeglądu" | etap 2 |
-| 7 | Uruchomić notatnik z LM Studio i Bielikiem 4.5B: **Run → Restart Kernel and Run All Cells**, zapisać notatnik z wynikami | cały notatnik |
-| 8 | Jeśli zmienicie oceny albo wygenerujecie odpowiedzi od nowa (`UZYJ_ZAPISANYCH = False`): poprawić liczby w komórkach z wnioskami, żeby zgadzały się z tabelami | komórki "Wniosek…" |
-| 9 | **Bielik 11B:** oceny (`rozmiar` = `"11b"` w `OCENY_WT`) wystawiono po przeczytaniu `wyniki/*_11b.csv`; sprawdzić je razem jak pozostałe (pkt 5). Przy ponownym generowaniu 11B (`LMSTUDIO_MODEL=bielik-11b-v3.0-instruct`) ocenić odpowiedzi od nowa | `OCENY_WT`, etap 6 |
-| 10 | Uzupełnić sekcję "Narzędzia AI": z jakich narzędzi korzystaliście i do czego | koniec notatnika |
